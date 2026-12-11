@@ -1,0 +1,142 @@
+{
+  "test": {
+    "background": {
+      "dice": 0.9969,
+      "iou": 0.9939
+    },
+    "zona_pellucida": {
+      "dice": 0.9755,
+      "iou": 0.9526
+    },
+    "ooplasm": {
+      "dice": 0.9964,
+      "iou": 0.9928
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.9808826050758361
+    },
+    {
+      "epoch": 2,
+      "loss": 0.48045466899871825
+    },
+    {
+      "epoch": 3,
+      "loss": 0.17390671455860138
+    },
+    {
+      "epoch": 4,
+      "loss": 0.08574091896414757,
+      "test": {
+        "background": {
+          "dice": 0.9914,
+          "iou": 0.983
+        },
+        "zona_pellucida": {
+          "dice": 0.9294,
+          "iou": 0.869
+        },
+        "ooplasm": {
+          "dice": 0.9893,
+          "iou": 0.9789
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0649430711567402
+    },
+    {
+      "epoch": 6,
+      "loss": 0.051936205983161926
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0500173676609993
+    },
+    {
+      "epoch": 8,
+      "loss": 0.04119853214919567,
+      "test": {
+        "background": {
+          "dice": 0.9961,
+          "iou": 0.9922
+        },
+        "zona_pellucida": {
+          "dice": 0.9681,
+          "iou": 0.939
+        },
+        "ooplasm": {
+          "dice": 0.9956,
+          "iou": 0.9912
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "loss": 0.03915765391290188
+    },
+    {
+      "epoch": 10,
+      "loss": 0.03702791567146778
+    },
+    {
+      "epoch": 11,
+      "loss": 0.03509627458453178
+    },
+    {
+      "epoch": 12,
+      "loss": 0.03328865647315979,
+      "test": {
+        "background": {
+          "dice": 0.9967,
+          "iou": 0.9935
+        },
+        "zona_pellucida": {
+          "dice": 0.9727,
+          "iou": 0.9474
+        },
+        "ooplasm": {
+          "dice": 0.9958,
+          "iou": 0.9916
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "loss": 0.031652647465467455
+    },
+    {
+      "epoch": 14,
+      "loss": 0.030400456041097642
+    },
+    {
+      "epoch": 15,
+      "loss": 0.029986463382840157
+    },
+    {
+      "epoch": 16,
+      "loss": 0.029562653064727783,
+      "test": {
+        "background": {
+          "dice": 0.9969,
+          "iou": 0.9939
+        },
+        "zona_pellucida": {
+          "dice": 0.9755,
+          "iou": 0.9526
+        },
+        "ooplasm": {
+          "dice": 0.9964,
+          "iou": 0.9928
+        }
+      }
+    }
+  ],
+  "morphometry_mae_px": {
+    "ooplasm_diameter": 0.106,
+    "zona_thickness": 0.168
+  }
+}
